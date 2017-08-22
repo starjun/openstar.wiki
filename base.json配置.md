@@ -1,0 +1,1 @@
+base.json位于openstar/conf_json/目录下。
