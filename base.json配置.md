@@ -1,6 +1,5 @@
 base.json位于openstar/conf_json/目录下。
-`
-{
+```{
 
 	"redis_Mod" : {"state":"on","ip":"127.0.0.1","Port" : 6379,"Password":""},
 
@@ -72,5 +71,4 @@ base.json位于openstar/conf_json/目录下。
 		],
 		"tb_concat":" "
 	}
-}
-`
+}```
