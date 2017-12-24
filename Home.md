@@ -18,3 +18,12 @@ Welcome to the openstar wiki!
 **SETP 2 host,method规则模块**
 
 [host_method_Mod](https://github.com/starjun/openstar/wiki/2-host_method_Mod) host_method_Mod.json
+
+
+**SETP 3 rewrite跳转规则模块**
+
+[rewrite_Mod](https://github.com/starjun/openstar/wiki/3-rewrite_Mod) rewrite_Mod.json
+
+**SETP 4 host独立规则模块**
+
+[host_Mod](https://github.com/starjun/openstar/wiki/4-host_Mod) host_Mod/*.json
