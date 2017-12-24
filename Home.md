@@ -8,4 +8,8 @@ Welcome to the openstar wiki!
 
 **SETP 0 配置获取用户真实ip**
 
-[realIpFrom_Mod](https://github.com/starjun/openstar/wiki/realIpFrom_Mod) realIpFrom_Mod.json
+[realIpFrom_Mod](https://github.com/starjun/openstar/wiki/0 realIpFrom_Mod) realIpFrom_Mod.json
+
+**SETP 1 IP规则模块**
+
+[ip_Mod](https://github.com/starjun/openstar/wiki/1 ip_Mod) realIpFrom_Mod.json
