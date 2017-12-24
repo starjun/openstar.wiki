@@ -33,3 +33,11 @@ realIpFrom_Mod 该模块是配置获取用户真实ip的
     }
 }
 ```
+
+1：如果要配置所有直连ip都从header头取，就参考 localhost 这个例子，realipfrom 表示是从哪个字段取。
+
+2：如果要配置在一些ip段从header头取，参考 www.g.com 这个
+
+3：如果要配置在几个ip从header头取，参考 101.200.122.200
+
+4：如果只是一个ip,参考 id.game.com
