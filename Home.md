@@ -13,3 +13,8 @@ Welcome to the openstar wiki!
 **SETP 1 IP规则模块**
 
 [ip_Mod](https://github.com/starjun/openstar/wiki/1-ip_Mod) ip_Mod.json
+
+
+**SETP 2 host,method规则模块**
+
+[host_method_Mod](https://github.com/starjun/openstar/wiki/2-host_method_Mod) host_method_Mod.json
