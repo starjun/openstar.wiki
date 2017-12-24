@@ -62,7 +62,7 @@ Welcome to the openstar wiki!
 
 **SETP 13 频率限制规则模块**
 
-[network_Mod](https://github.com/starjun/openstar/wiki/4-network_Mod) network_Mod.json
+[network_Mod](https://github.com/starjun/openstar/wiki/13-network_Mod) network_Mod.json
 
 **SETP 14 response内容替换规则模块**
 
