@@ -1,4 +1,7 @@
-base.json位于openstar/conf_json/目录下。
+base.json 是整个openstar的基础配置，需要大家仔细阅读
+
+**（对应配置文件：conf_json/base.json）**
+
 ```
 {
   ~~"openstar_version":"v 1.5.0.7",~~
