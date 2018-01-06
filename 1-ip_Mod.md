@@ -1,8 +1,10 @@
-**ip_Mod ip拦截模块**
+ip_Mod ip拦截模块
+
+**（对应配置文件：conf_json/ip/[allow.ip,deny.ip,log.ip]）**
 
 这里取到的ip是根据配置得到的，如果配置了`realIpFrom_Mod`那么ip可能就是从`http`头获取的，否则就是取的是直连`ip`
 
-该模块是拦截流程中的第一步，对ip的访问控制，在 `/conf_json/ip/` 目录下
+该模块是拦截流程中的第一步，对ip的访问控制
 
 文件 `allow.ip` 配置的是白名单ip列表，写上白名单的ip即可，记得要换行。
 
