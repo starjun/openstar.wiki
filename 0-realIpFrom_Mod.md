@@ -1,4 +1,6 @@
-realIpFrom_Mod 该模块是配置获取用户真实ip的（对应配置文件：conf_json/realIpFrom_Mod.json）
+realIpFrom_Mod 该模块是配置获取用户真实ip的
+
+（对应配置文件：conf_json/realIpFrom_Mod.json）
 
 在使用高防IP，CDN，云WAF 时，用户的真实IP被放到http头中去了，就需要开启该模块并进行配置。
 
