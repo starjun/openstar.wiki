@@ -1,8 +1,8 @@
 post_Mod POST请求参数过滤模块
 
-（对应配置文件：conf_json/post_Mod.json）
+**（对应配置文件：conf_json/post_Mod.json）**
 
-该模块是整个访问控制规则的 第12步 用于配置POST请求参数的访问控制
+该模块是整个访问控制规则的 **第12步** 用于配置POST请求参数的访问控制
 
 ```
 [
