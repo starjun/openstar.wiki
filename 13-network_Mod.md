@@ -21,6 +21,7 @@ network_Mod 连接频率限制模块
         "network":{"maxReqs":20,"pTime":10,"blackTime":600},
         "hostname": ["id.game.com",""],
         "uri": ["^/2.html$","jio"]
-    }
+    },
+    ... # 下一条规则
 ]
 ```
