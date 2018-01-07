@@ -2,7 +2,7 @@ rewrite_Mod 跳转规则模块
 
 **（对应配置文件：conf_json/rewrite_Mod.json）**
 
-该模块是访问控制的第三步，用于配置rewrite跳转使用的
+该模块是访问控制的 **第三步** ，用于配置rewrite跳转使用的
 
 ```
 [
