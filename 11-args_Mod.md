@@ -8,9 +8,13 @@ args_Mod GET请求参数规则模块
 [
     {
         "state": "on",
+        # 该条规则开关（on/off）
         "hostname": ["*",""],
+        # host匹配规则；第一个参数：匹配内容，第二个：匹配方式，字符串等于（该条规则是匹配任意字符串）
         "args_data": ["\\.\\./","jio"],
+        # args_data匹配规则；第一个参数：匹配内存，第二个：匹配方式，正则匹配
         "action": "deny"
+        # 执行动作：拒绝（allow/deny/log）
     },
     {
         "state": "on",
@@ -131,6 +135,7 @@ args_Mod GET请求参数规则模块
         "hostname": ["*",""],
         "args_data": ["(onmouseover|onerror|onload)\\=\t","jio"],
         "action": "deny"
-    }
+    },
+    ... # 下一条规则
 ]
 ```
