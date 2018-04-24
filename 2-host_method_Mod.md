@@ -16,7 +16,7 @@
                 "GET":true
                 # 允许的 method
             },
-            "list"
+            "dict"
             # 表示该规则是用list匹配，同样支持其他写法，如 table 字符串等于/保护正则 这里建议使用list或者table
         ],
         "hostname":[
@@ -26,7 +26,7 @@
                 "www.g.com":true
                 # 允许的host名称
             },
-            "list"
+            "dict"
             # 表示该条规则是用list匹配
         ]
     },
