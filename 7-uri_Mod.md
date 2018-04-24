@@ -18,7 +18,7 @@ uri_Mod uri规则过滤模块
     },
     {
         "state": "on",
-        "hostname": [["127.0.0.1","passport.game.com"],"table"],
+        "hostname": [["127.0.0.1","passport.game.com"],"list"],
         # host匹配规则；第一个参数：匹配内容。第二个：匹配方式；（这里是匹配table中的host名称，字符串等于匹配）
         "uri": ["\\.(gif|jpg|png|jpeg|bmp|ico)$","jio"],
         "action": "allow"
