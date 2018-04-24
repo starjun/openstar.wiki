@@ -18,7 +18,7 @@ realIpFrom_Mod 该模块是配置获取用户真实ip的
         "ips": [[
             "101.254.241.149",
             "106.37.236.170"],
-            "table"
+            "list"
         ],
         "realipfrom": "x_for_f"
     },
