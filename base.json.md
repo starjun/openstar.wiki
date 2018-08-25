@@ -56,10 +56,16 @@ base.json 是整个openstar的基础配置，需要大家仔细阅读
   "cookie_Mod" : "on",
   # 该参数是否启用cookie过滤
 
-  "args_Mod" : "on",
+  "args_Mod" : {
+     "state":"on",
+     "HPP_state":"on" # 控制是否直接拦截GET的参数污染攻击
+  },
   # 该参数是否启用args过滤，准确的说是args_data过滤
 
-  "post_Mod" : "on",
+  "post_Mod" : {
+     "state":"on",
+     "HPP_state":"on" # 控制是否直接拦截POST的参数污染攻击
+  }
   # 该参数是否启用post过滤，准确的说是posts_data过滤
 
   "post_form":12040,
