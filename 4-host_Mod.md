@@ -29,7 +29,7 @@ host_Mod 基于域名网站的私有规则模块
         "uri": ["\\.(css|js|flv|swf|woff|txt)$","jio"]
         # 匹配uri的条件 这里是用正则进行匹配
         # 第一个参数：匹配内容，第二个：匹配方式
-    },
+    }, # 此规则写法 在 1.7.1.1 后不再支持
     {
         "state": "on",
         "action":["log","referer"],
@@ -38,15 +38,15 @@ host_Mod 基于域名网站的私有规则模块
         "referer": ["hao123","in",true]
         # 匹配referer  这里是要匹配 referer不包含hao123
         # 第一个参数：匹配内容，第二个：匹配方式，第三个：是否取反
-    },
+    },# 此规则写法 在 1.7.1.1 后不再支持
     {
         "state": "on",
         "action":["deny","useragent"],
         "useragent": ["baidu","in"]
-    },
+    },# 此规则写法 在 1.7.1.1 后不再支持
     {
         "state": "on",
-        "action":["deny","app_ext"],
+        "action":"deny",
         # 第一个参数是：执行动作，第二个：匹配字段（app_ext：表示规则组）
         "uri": ["/post.html",""],
         "post_form":1024,
@@ -58,13 +58,13 @@ host_Mod 基于域名网站的私有规则模块
         ["post_form",["(;|-|/)","jio",["image0",2]]]
         # 匹配规则中 第四个参数 默认是 and
         ]
-    },
+    }, # 在 1.7.1.1 新的写法
     {
         "state": "on",
-        "action":["deny","network"],
+        "action":"deny",
         "network":{"maxReqs":30,"pTime":10,"blackTime":600},
         # 频率规则 第一个参数：单位时间访问最大值，第二个：单位时间，第三个：封锁时间 
         "uri": ["/index.html",""]
-    }
+    }  # 在 1.7.1.1 新的写法
 ]
 ```
