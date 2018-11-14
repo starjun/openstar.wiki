@@ -93,7 +93,7 @@ base.json 是整个openstar的基础配置，需要大家仔细阅读
   "htmlPath" : "/opt/openresty/openstar/index/",
   # 该参数表示在app_Mod规则中一些文件、脚本存放路径
 
-  "denyMsg" : {"state":"on","msg":403},
+  "denyMsg" : {"state":"on","msg":"deny by 403","http_code":403},
   # 该参数表示，应用层拒绝访问时，显示的内容配置（现支持基于host配置内容/状态码）关联对应denyHost_Mod.json文件
 
   "log_conf": {
